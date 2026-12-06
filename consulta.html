@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="pt-BR"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Ávila Hidráulicas | Consultar agendamento</title><link rel="stylesheet" href="css/style.css"></head>
+<body>
+<header><div class="container header-content">
+  <a class="brand" href="index.html"><span class="brand-mark">AH</span><span class="brand-copy"><strong>Ávila Hidráulicas</strong><span>Instalações e manutenção</span></span></a>
+  <nav class="nav nav-fixa"><a href="index.html">Serviços</a><a href="agendamento.html">Agendar atendimento</a><a href="consulta.html">Consultar agendamento</a></nav>
+</div></header>
+<main class="container">
+  <div class="section-head"><div><h2>Consultar agendamento</h2><p>Informe o número da OS e o e-mail usado no agendamento para ver a situação e as notificações.</p></div></div>
+  <div class="form-layout">
+    <form id="form-consulta" novalidate>
+      <div class="field"><label for="protocolo">Número da OS</label><input id="protocolo" placeholder="OS-0001" autocomplete="off"><small class="field-error" id="erro-protocolo"></small></div>
+      <div class="field"><label for="email">E-mail</label><input id="email" type="email" autocomplete="email"><small class="field-error" id="erro-email"></small></div>
+      <div class="actions"><button class="btn" type="submit">Consultar</button></div>
+    </form>
+    <aside class="summary"><h3>Como funciona</h3><p>O número da OS aparece na tela de confirmação do agendamento e nas notificações enviadas.</p><p>Você pode cancelar pelo site com antecedência mínima definida pela empresa.</p></aside>
+  </div>
+  <div id="resultado-consulta" style="margin-top:24px"></div>
+</main>
+<footer>Ávila Hidráulicas — projeto demonstrativo</footer>
+<script src="js/core/boot.js"></script><script src="js/public/consulta.js"></script>
+</body></html>
